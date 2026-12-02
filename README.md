@@ -7,3 +7,5 @@
 Julia package for functions commonly used in economic models.
 
 The intention is to have numerically robust, well-tested implementations for the functions and their derivatives. Logarithm and similar domain transformations are used wherever they make sense.
+
+Currently for my own use, if I register I will consider a more specific name.

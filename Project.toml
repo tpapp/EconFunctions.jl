@@ -1,10 +1,16 @@
 name = "EconFunctions"
 uuid = "851584e1-a97c-40e1-b40b-fc304c0debd5"
-authors = ["Tamás K. Papp <tkpapp@gmail.com>"]
 version = "0.1.0"
-
-[compat]
-julia = "1.10"
+authors = ["Tamás K. Papp <tkpapp@gmail.com>"]
 
 [workspace]
 projects = ["test"]
+
+[deps]
+DocStringExtensions = "ffbed154-4ef7-542d-bbb7-c09d3a79fcae"
+LogExpFunctions = "2ab3a3ac-af41-5b50-aa03-7779005ae688"
+
+[compat]
+DocStringExtensions = "0.10"
+LogExpFunctions = "1"
+julia = "1.10"
